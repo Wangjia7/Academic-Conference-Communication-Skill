@@ -16,11 +16,6 @@
 - `CONFERENCE_CASEBOOK.md`：基于 *New Frontiers in Cosmology 2026* 现场照片与 Fireslides 提炼的案例。
 - `README.md`：本文件。
 
-
-## 2026-08-21 补充照片更新
-
-`CONFERENCE_CASEBOOK.md` 新增了 Daisuke Nagai、Diffsky、Roger de Belsunce、Leander Thiele、Minas Karamanis 等现场 slide/poster 案例。
-
 ## 核心原则
 
 > **不要把论文翻译成 PPT。要设计听众在有限时间内形成的认知路径。**
