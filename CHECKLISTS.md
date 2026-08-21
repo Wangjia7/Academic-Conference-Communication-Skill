@@ -27,6 +27,8 @@
 - [ ] 每个 section 有清楚的 recovery point。
 - [ ] Final slide resolve 了开场 anchor。
 - [ ] 锚点没有变成 marketing slogan。
+- [ ] 至少有一个 scope/constraint anchor：观众知道什么**没有**被建模、什么保持固定。
+- [ ] 如果使用 “agnostic / independent / model-free”，明确剩余依赖。
 
 ---
 
@@ -44,6 +46,9 @@
 - [ ] 有没有重复 narration 的文字？
 - [ ] 有没有超过 2–3 个互相竞争的视觉中心？
 - [ ] 这页是否真的值得存在？
+- [ ] 如果是新 pipeline，观众能看出 **what stays / what changes** 吗？
+- [ ] 如果是 comparison slide，最后是否有一句 decision / bottom line，而不只是 feature checklist？
+- [ ] 如果标题很挑衅，证据是否在本页或下一页立刻可检验？
 
 ---
 
@@ -85,6 +90,8 @@
 - [ ] 没有连续使用 moreover / furthermore / hence。
 - [ ] 没有为了“高级”而用难发音、低频词替代简单词。
 - [ ] 没有逐字照读 slide。
+- [ ] 至少有 1–3 个短 rhetorical beats 用来 reset 逻辑，而不是全程复杂句。
+- [ ] “That was not a preference / Here is the catch / We are not quite there yet” 之类短句只在真正转折时使用。
 
 ---
 
@@ -150,7 +157,24 @@
 
 > What survives the test?
 
+并再问：
+
+- [ ] 我是在 **model the nuisance**，还是可以 **design around the nuisance**？
+- [ ] 有无 observable / cross-correlation 可以直接测到 nuisance 相关物理量，从而减少 marginalization 依赖？
+- [ ] finder / catalogue 是否被错误地当成 deterministic preprocessing？结构不确定性是否应向后传播？
+
 而不只是展示一排 tests。
+
+---
+
+# I.5 Credibility Beat Checklist
+
+- [ ] 我有没有明确说出“旧工具在哪里坏”？
+- [ ] 有没有一句清楚的现实约束，而不是把所有方法选择包装成优势？
+- [ ] 有没有说明当前工作 “not quite there yet” 的具体边界？
+- [ ] 新方法介绍时，是否有 `KEPT / SWAPPED IN` 或等价 change map？
+- [ ] Final bottom line 同时包含：结果、定量意义、dominant caveat、next step。
+- [ ] “independent of X” 是否真的只删除了 X，而不是暗示 assumption-free？
 
 ---
 
@@ -290,7 +314,7 @@ next test
 - 0–4：只展示最好结果。
 - 5–8：有 limitations。
 - 9–12：有 robustness / failure mode。
-- 13–15：最强反对意见已被主动纳入论证，backup/Q&A 准备充分。
+- 13–15：最强反对意见已被主动纳入论证；scope/constraint 清楚；新方法的 what-stays/what-changes 明确；backup/Q&A 准备充分。
 
 ### 解释
 - 85–100：强 conference / seminar 水平。
@@ -309,5 +333,6 @@ next test
 3. 三个 anchor 是什么？
 4. 哪一页最容易超时？
 5. 最后一句是什么？
+6. 我有没有一句话说清楚“这个结论仍然依赖什么”？
 
 不要在上台前继续改细节。

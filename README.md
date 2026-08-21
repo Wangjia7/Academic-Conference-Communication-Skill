@@ -1,6 +1,6 @@
 # Academic Conference Communication Skill
 
-面向**非英文母语科研者**的国际学术会议表达技能包。重点适用于物理、天文、宇宙学、数据科学、AI4Science 等英语主导的 STEM 场景。
+面向**非英文母语科研者**的国际学术会议表达技能包。当前版本已纳入 *New Frontiers in Cosmology 2026* 两批现场照片（原 `Archive.zip` + 补充 `Archive 2.zip`）的案例复盘。重点适用于物理、天文、宇宙学、数据科学、AI4Science 等英语主导的 STEM 场景。
 
 本技能包同时服务两种用途：
 
@@ -15,6 +15,21 @@
 - `CHECKLISTS.md`：演讲、slide、poster、Q&A、networking 快速检查表。
 - `CONFERENCE_CASEBOOK.md`：基于 *New Frontiers in Cosmology 2026* 现场照片与 Fireslides 提炼的案例。
 - `README.md`：本文件。
+
+
+## 2026-08-21 补充照片更新
+
+新增的 8 月 10 日照片使 skill 从“漂亮 slide / 语言细节”进一步扩展到几种更结构化的能力：
+
+- **scope / constraint anchor**：明确方法不做什么、为什么某个选择是现实约束；
+- **bottom-line synthesis**：结论页同时给 result、degeneracy broken、caveat、next step；
+- **state-of-play / failure table**：先说标准工具在哪里坏，再引出新方法；
+- **KEPT / SWAPPED IN change map**：新 pipeline 说明什么没变、只替换了什么；
+- **model the nuisance vs design around the nuisance**：区分“把 nuisance 建模得更复杂”和“设计尽量绕开 nuisance 的 observable”；
+- **probabilistic catalogue framing**：把 void/filament/group finder 结果视为可能需要传播的不确定对象；
+- **rhetorical beats for non-native speakers**：用短句标记真正的科学转折，而不是追求复杂 native-like 句法。
+
+`CONFERENCE_CASEBOOK.md` 新增了 Daisuke Nagai、Diffsky、Roger de Belsunce、Leander Thiele、Minas Karamanis 等现场 slide/poster 案例。
 
 ## 核心原则
 

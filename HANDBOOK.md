@@ -355,6 +355,29 @@ today
 
 ---
 
+## 4.8 Constraint / scope anchor：一个经常被忽略的“可信度锚点”
+
+补充照片中有两类很值得非母语者学习的表达：
+
+- Diffsky 直接说当前目标 **“not quite there yet”**；
+- Minas Karamanis 用 **“That was not a preference.”** 解释为什么过去只能做 gradient-free inference。
+
+它们都不是自我贬低，而是在告诉观众：
+
+> **哪些选择来自物理/软件约束，哪些是方法偏好，当前模型又覆盖到哪里。**
+
+这类 anchor 可以是：
+
+> “This observable does not require a galaxy–halo model.”
+
+> “The constraint is sound-horizon agnostic, but it is not late-time-model free.”
+
+> “We are not quite there yet: the current forward model does not include selection effects.”
+
+一个好的 scope anchor 会在结论页再次出现，防止听众把局部结论扩张成更强 claim。
+
+---
+
 # 5. Assertion–Evidence：最值得系统学习的 slide 规则
 
 Harvard T.H. Chan 和 Penn State 的科学传播资源都强调一个共同方向：
@@ -552,7 +575,7 @@ Harvard T.H. Chan 和 Penn State 的科学传播资源都强调一个共同方�
 
 ---
 
-# 10. PPT 视觉语言：这次会议照片里最值得学的 8 个模式
+# 10. PPT 视觉语言：两批会议照片里最值得学的 12 个模式
 
 ## 10.1 Hero visual
 
@@ -679,6 +702,98 @@ AI/ML 与 cosmology 交叉以后，越来越多：
 
 ---
 
+## 10.9 `The Bottom Line` 不是 Conclusion 的换皮
+
+补充照片 `IMG_4152` 给了一个很好的真实案例：一页同时放了
+
+- 当前物理模型；
+- 新的 cross-correlation / probe；
+- 当前与未来 survey；
+- 底部再用一句完整结论收束到 feedback、non-thermal pressure 与 mass bias。
+
+所以强的 bottom-line slide 不是：
+
+> “We obtained tighter constraints.”
+
+而更接近：
+
+```text
+What we can measure
+→ what degeneracy it breaks
+→ expected precision / regime
+→ what physical uncertainty is left
+```
+
+**Bottom line 是 decision layer。** 它帮助观众判断“所以这件事在科学上改变了什么”。
+
+---
+
+## 10.10 `STATE OF PLAY → THE CONSTRAINT → WHAT'S NEXT`
+
+Minas Karamanis 的 `IMG_4192–4194` 展示了一个非常成熟的三段式方法报告结构：
+
+1. **STATE OF PLAY — Where the standard tools break**
+2. **THE CONSTRAINT — All of this is gradient-free**
+3. **WHAT'S NEXT — Persistent Sampling, with gradients**
+
+它比“Background → Method → Results”更强，因为每一段都回答一个决策问题：
+
+- 旧工具为什么不够？
+- 现实限制是什么？
+- 新方法究竟改了哪一块？
+
+尤其适合 inference / software / method-development talk。
+
+---
+
+## 10.11 `KEPT / SWAPPED IN`：告诉观众什么没有变
+
+介绍新 pipeline 时，最费脑力的不是新模块本身，而是观众不知道：
+
+> “所以你把整个方法都换了吗？”
+
+补充照片中的做法是直接分：
+
+- **KEPT**：outer architecture / target / validation logic；
+- **SWAPPED IN**：new kernel / sampler / representation。
+
+这个结构非常适合：
+
+- MCMC → HMC / SMC；
+- deterministic finder → probabilistic finder；
+- empirical stack → flow model；
+- summary likelihood → field-level likelihood。
+
+它本质上是一个**change map**。
+
+---
+
+## 10.12 强问题标题可以很挑衅，但必须立刻可证伪
+
+`IMG_4183` 的标题是：
+
+> **Deterministic void finding is wrong**
+
+这比 `Probabilistic Void Finding` 强很多，但它之所以成立，是因为后面立刻给出：
+
+- 对 galaxy-position perturbation 的不稳定性；
+- 随机映射的替代方案；
+- cosmological-information comparison。
+
+因此可以用强标题：
+
+> “The standard pipeline breaks here.”
+
+> “This compression loses information.”
+
+但必须尽快回答：
+
+> **By what test? In what regime? Compared with what baseline?**
+
+否则只是 clickbait。
+
+---
+
 # 11. “好看”不等于“高级”：Senior-style 的真实特征
 
 所谓“像 senior scientist 的 slide”，通常不是指设计特别复杂。
@@ -794,6 +909,34 @@ AI/ML 与 cosmology 交叉以后，越来越多：
 
 ---
 
+# 13.5 `model the nuisance` vs `design around the nuisance`
+
+补充照片里一个很明显的科学表达趋势是：报告人不只说“we marginalize over X”，还会主动强调：
+
+> “without modeling galaxies”
+
+> “sound-horizon agnostic”
+
+> “independently of dark energy?”
+
+这类说法非常有力量，但要精确使用。
+
+### `model the nuisance`
+
+> “We marginalize over a flexible baryonic model.”
+
+### `design around the nuisance`
+
+> “This cross-correlation sidesteps the galaxy–halo connection.”
+
+> “We construct a sound-horizon-agnostic route to H0.”
+
+后者常常更容易形成一个清晰 scientific story，但**不要把 `agnostic` 等价成 `assumption-free`**。最好马上补一句剩余依赖：
+
+> “It removes the dependence on X, but still relies on Y and Z.”
+
+---
+
 # 14. `Bottom line`、`Take-home`、`Punchline` 的语感区别
 
 ## Take-home message
@@ -904,6 +1047,28 @@ AI/ML 与 cosmology 交叉以后，越来越多：
 - 重音；
 - 清晰度；
 - 紧张时的稳定性。
+
+### Short rhetorical beat：非母语者反而很好用
+
+不要认为所有句子都必须“完整、优雅、像论文”。会议照片中一个非常强的例子是：
+
+> “That was not a preference.”
+
+下一句才解释真正的 technical constraint。
+
+类似的安全用法：
+
+> “Here is the catch.”
+
+> “This is where the standard tools break.”
+
+> “We are not quite there yet.”
+
+> “The key point is not the precision. It is the independence.”
+
+这种短句的作用是**给听众和演讲者同时 reset**。对非母语者尤其有用，因为它让关键逻辑不依赖一个 35-word complex sentence。
+
+限制：一场 talk 用 2–5 次足够。每页都这么说会显得刻意。
 
 ---
 
@@ -1442,7 +1607,7 @@ PPT 应放：
 
 # 45. 资料来源与进一步阅读
 
-以下是本手册中通用原则的主要外部参考。会议案例详见 `CONFERENCE_CASEBOOK.md`。
+以下是本手册中通用原则的主要外部参考。会议案例详见 `CONFERENCE_CASEBOOK.md`。 `CONFERENCE_CASEBOOK.md` 已同时纳入原始 `Archive.zip` 与补充 `Archive 2.zip`，新增 bottom-line synthesis、probabilistic void finding、state-of-play/failure table、kept-vs-swapped change map 等案例。
 
 ## Slide design
 

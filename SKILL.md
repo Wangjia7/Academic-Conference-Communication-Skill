@@ -270,6 +270,18 @@ A final research map that echoes the opening problem.
 
 A hand-drawn roadmap can work better than a dense Gantt-style slide if the point is conceptual.
 
+## 6.8 Constraint / scope anchor
+
+A recurring statement of what the analysis **does not assume**, **cannot yet do**, or **must hold fixed**.
+
+Examples:
+- “No galaxy–halo model enters this observable.”
+- “The inference is sound-horizon agnostic.”
+- “This part is gradient-free — not by preference, but by constraint.”
+- “We are not quite there yet: the current model does not include X.”
+
+This is a **credibility anchor**. Revisit it when interpreting the result so the audience can distinguish a true scientific conclusion from an artifact of the assumed scope.
+
 ## Anchor rhythm
 
 Use:
@@ -381,6 +393,43 @@ Best when future directions are branching and conceptual.
 Keep conclusions visible throughout Q&A.
 
 Do not end on a blank “Thank you” slide unless venue norms require it.
+
+## 9.9 State-of-play / requirement slide
+
+Use when comparing methods or motivating a new inference engine.
+
+Structure:
+
+```text
+What existing tools do well
+→ where each breaks
+→ requirements the new method must satisfy
+→ one bottom-line sentence
+```
+
+A compact comparison table is useful only if the failure criterion is explicit. Do not make a feature checklist with no decision.
+
+## 9.10 “What stays / what changes” slide
+
+Useful when a new method modifies only one part of a familiar pipeline.
+
+```text
+KEPT: outer architecture, likelihood target, validation
+SWAPPED IN: sampler / kernel / representation
+```
+
+This reduces cognitive load because the audience does not have to relearn the whole system.
+
+## 9.11 Bottom-line synthesis slide
+
+A strong bottom-line slide should answer four things:
+
+1. what was measured/built;
+2. the quantitative scientific consequence;
+3. the dominant limitation;
+4. what becomes possible next.
+
+“The Bottom Line” is not a decorative section title. It should make the decision or interpretation easier.
 
 # 10. Graph and equation rules
 
@@ -504,6 +553,18 @@ Example:
 
 The slash is a rehearsal mark, not spoken punctuation.
 
+## Rhetorical-beat rule
+
+Short standalone sentences can be more effective than polished complex prose, especially for non-native speakers.
+
+Examples:
+- “That was not a preference. It was a constraint.”
+- “Here is where the standard tools break.”
+- “We are not quite there yet.”
+- “Now the interesting part is the failure mode.”
+
+Use at most a few per talk. A beat should mark a genuine turn in the argument, not manufacture drama.
+
 # 13. Signposting should be functional, not ceremonial
 
 Avoid excessive:
@@ -526,6 +587,10 @@ High-value signposts:
 - “Let me separate two issues.”
 - “For the rest of the talk, I’ll focus on…”
 - “The bottom line is…”
+- “Let me separate what changes from what stays fixed.”
+- “The key point is not X; it is Y.”
+- “This sidesteps X rather than modeling it.”
+- “A useful way to phrase the constraint is…”
 
 # 14. Scientific confidence calibration
 
@@ -576,6 +641,13 @@ Distinguish:
 - **OOD / distribution shift**: data differ from training/reference distribution.
 
 When editing a talk, use the most precise term rather than choosing the fashionable one automatically.
+
+Also distinguish two robustness strategies:
+
+- **model the nuisance**: enlarge the forward/nuisance model and marginalize;
+- **design around the nuisance**: construct an observable or comparison that is insensitive to, orthogonal to, or directly measures the nuisance.
+
+When possible, ask whether the second strategy can reduce model dependence before adding more parameters.
 
 # 16. Q&A protocol: CALM
 
@@ -814,6 +886,14 @@ When asked to review an existing talk, score five dimensions:
 4. **Spoken English & transitions** /20
 5. **Credibility: caveats, robustness, Q&A readiness** /15
 
+Before scoring, perform a **credibility-beat audit**:
+
+- Is the strongest modeling assumption stated early enough?
+- Is there a slide showing where the current method breaks?
+- Is “what changes / what stays fixed” explicit for a new pipeline?
+- Does any “agnostic / independent / model-free” claim specify exactly which dependence is removed and which remain?
+- Is the final bottom line quantitative and caveated?
+
 Then return:
 
 ```text
@@ -825,7 +905,9 @@ Slides to split:
 Slides that need assertion titles:
 Missing anchor:
 Missing pressure-test/failure-mode slide:
-Suggested final take-home:
+Missing scope/constraint anchor:
+Need a “what stays / what changes” slide?:
+Suggested final bottom-line synthesis:
 ```
 
 # 25. Output modes
@@ -837,7 +919,8 @@ Return:
 - narrative spine;
 - section timing;
 - slide-by-slide function;
-- anchors;
+- anchors, including scope/constraint anchors when relevant;
+- explicit credibility beats;
 - Q&A risk list.
 
 ## `slide_rewrite`
@@ -847,7 +930,8 @@ For each slide return:
 - what to keep;
 - what to remove;
 - recommended visual;
-- spoken transition.
+- spoken transition;
+- whether the slide needs a bottom-line band, constraint statement, or kept/swapped contrast.
 
 ## `speaker_notes_polish`
 Return:
@@ -894,6 +978,7 @@ When external sources or user files are supplied:
 - do not claim a phrase is “American” or “British” without evidence;
 - when describing a visual trend, call it a pattern observed in the sampled conference unless broader evidence is available;
 - preserve scientific uncertainty;
+- if photos were selected partly for aesthetics, separate **content-interest evidence** from **design-interest evidence** rather than inferring research preference from a single beautiful slide;
 - cite papers/people/pages when the user asks for a research-grounded output.
 
 # 27. Final quality test
@@ -910,3 +995,6 @@ Before finalizing a talk or slide plan, ask internally:
 8. Are 3–7 anchors repeated?
 9. Can a non-native speaker say the notes comfortably?
 10. Does the final slide contain scientific content worth leaving on screen during Q&A?
+11. Have I stated what the method **does not** assume or cannot yet do?
+12. If I claim something is “agnostic”, “independent”, or “model-free”, have I named the remaining dependencies?
+13. For a new pipeline, can the audience see what stayed fixed and what changed?

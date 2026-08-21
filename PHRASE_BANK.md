@@ -128,6 +128,8 @@
 
 - “The bottom line is that …”
 - “So the bottom line is …”
+- “The bottom line is not just tighter constraints; it is that we have separated X from Y.”
+- “The bottom line is: we can measure X, but Y remains the dominant limitation.”
 
 ## Take-home
 **[SAFE]** 最稳妥。
@@ -236,6 +238,42 @@
 - “These outputs look plausible and pass most of the smell tests.”
 
 注意：不是正式统计 test。
+
+---
+
+# 9.5 Scope / Constraint / “Agnostic” 表达
+
+## 说明现实约束
+
+- “That was not a preference; it was a constraint.”
+- “The practical constraint is …”
+- “This is the regime where the standard tools break.”
+- “We are not quite there yet.”
+- “At the moment, the model does not include …”
+- “For now, we hold X fixed.”
+
+## 告诉观众什么没有变
+
+- “Let me separate what changes from what stays fixed.”
+- “The outer architecture is unchanged.”
+- “What we swap in is a different sampler/kernel/model.”
+- “Everything else in the pipeline is kept fixed.”
+
+## 绕开 nuisance，而不是把它建得更复杂
+
+- “This sidesteps the galaxy–halo connection rather than modeling it.”
+- “The observable is insensitive to X by construction.”
+- “Can we build an X-agnostic measurement?”
+- “This removes the dependence on X, but it still relies on Y and Z.”
+- “Agnostic does not mean assumption-free.”
+
+## 用一个‘观众代理人’指出结论还不够
+
+- “A neutrino physicist may not be satisfied by that answer.”
+- “From an observer’s point of view, the remaining question is …”
+- “A theorist would immediately ask whether …”
+
+这种句式可以自然引出下一层问题，但不要虚构某个群体的共识。
 
 ---
 
@@ -510,6 +548,12 @@
 - “This does *not* mean …”
 - “Let me be precise about what we are claiming.”
 - “I’ll come back to this.”
+- “That was not a preference.”
+- “Here is where the standard tools break.”
+- “We are not quite there yet.”
+- “The key point is not X; it is Y.”
+- “Let me separate what changes from what stays fixed.”
+- “This sidesteps X rather than modeling it.”
 
 这些句式比高级连接词更能构建现场逻辑。
 
