@@ -19,16 +19,6 @@
 
 ## 2026-08-21 补充照片更新
 
-新增的 8 月 10 日照片使 skill 从“漂亮 slide / 语言细节”进一步扩展到几种更结构化的能力：
-
-- **scope / constraint anchor**：明确方法不做什么、为什么某个选择是现实约束；
-- **bottom-line synthesis**：结论页同时给 result、degeneracy broken、caveat、next step；
-- **state-of-play / failure table**：先说标准工具在哪里坏，再引出新方法；
-- **KEPT / SWAPPED IN change map**：新 pipeline 说明什么没变、只替换了什么；
-- **model the nuisance vs design around the nuisance**：区分“把 nuisance 建模得更复杂”和“设计尽量绕开 nuisance 的 observable”；
-- **probabilistic catalogue framing**：把 void/filament/group finder 结果视为可能需要传播的不确定对象；
-- **rhetorical beats for non-native speakers**：用短句标记真正的科学转折，而不是追求复杂 native-like 句法。
-
 `CONFERENCE_CASEBOOK.md` 新增了 Daisuke Nagai、Diffsky、Roger de Belsunce、Leander Thiele、Minas Karamanis 等现场 slide/poster 案例。
 
 ## 核心原则
