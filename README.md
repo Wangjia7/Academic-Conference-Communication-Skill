@@ -1,6 +1,6 @@
 # Academic Conference Communication Skill
 
-面向**非英文母语科研者**的国际学术会议表达技能包。当前版本已纳入 *New Frontiers in Cosmology 2026* 两批现场照片（原 `Archive.zip` + 补充 `Archive 2.zip`）的案例复盘。重点适用于物理、天文、宇宙学、数据科学、AI4Science 等英语主导的 STEM 场景。
+面向**非英文母语科研者**的国际学术会议表达技能包。当前版本已纳入 *New Frontiers in Cosmology 2026* 案例复盘。重点适用于物理、天文、宇宙学、数据科学、AI4Science 等英语主导的 STEM 场景。
 
 本技能包同时服务两种用途：
 
